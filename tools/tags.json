@@ -449,5 +449,27 @@
   "keluarga": [
    "Pop"
   ]
+ },
+ "dd-bimbim-generasi-rubah": {
+  "genre": [
+   "Rock",
+   "Blues"
+  ],
+  "kota": [],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-falaci-sonder": {
+  "genre": [
+   "Rock alternatif",
+   "Elektronik"
+  ],
+  "kota": [
+   "Bogor"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
  }
 }
