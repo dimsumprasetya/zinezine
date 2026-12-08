@@ -490,5 +490,47 @@
    "Jakarta"
   ],
   "keluarga": []
+ },
+ "dd-occidentis-orizein-rahab": {
+  "genre": [
+   "Metalcore"
+  ],
+  "kota": [
+   "Manado"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-beverlyline-why": {
+  "genre": [
+   "Alternative pop"
+  ],
+  "kota": [
+   "Semarang"
+  ],
+  "keluarga": [
+   "Pop"
+  ]
+ },
+ "dd-havva-still-in-love": {
+  "genre": [
+   "Pop elektronik"
+  ],
+  "kota": [],
+  "keluarga": [
+   "Pop"
+  ]
+ },
+ "dd-underground-tower-eastern-war": {
+  "genre": [
+   "Metal"
+  ],
+  "kota": [
+   "Jakarta"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
  }
 }
