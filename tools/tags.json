@@ -532,5 +532,47 @@
   "keluarga": [
    "Rock"
   ]
+ },
+ "dd-death-prophecy-honor": {
+  "genre": [
+   "Death metal"
+  ],
+  "kota": [
+   "Salatiga"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-glofs-nincompoop": {
+  "genre": [
+   "Bedroom pop"
+  ],
+  "kota": [
+   "Bogor"
+  ],
+  "keluarga": [
+   "Pop"
+  ]
+ },
+ "dd-derau-kelabu-bodoh": {
+  "genre": [
+   "Pop rock"
+  ],
+  "kota": [],
+  "keluarga": [
+   "Pop"
+  ]
+ },
+ "a-banery-tur": {
+  "genre": [
+   "Pop"
+  ],
+  "kota": [
+   "Jakarta"
+  ],
+  "keluarga": [
+   "Pop"
+  ]
  }
 }
