@@ -648,5 +648,47 @@
   "keluarga": [
    "Rock"
   ]
+ },
+ "dd-starrducc-dopamin": {
+  "genre": [
+   "Indie pop"
+  ],
+  "kota": [
+   "Bogor"
+  ],
+  "keluarga": [
+   "Pop"
+  ]
+ },
+ "dd-funky-kopral-dompet-tipis": {
+  "genre": [
+   "Funk"
+  ],
+  "kota": [],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-holy-city-rollers-mystery": {
+  "genre": [
+   "Indie rock"
+  ],
+  "kota": [
+   "Jakarta"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-nothing-hero-resiliensi": {
+  "genre": [
+   "Punk"
+  ],
+  "kota": [
+   "Jakarta"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
  }
 }
