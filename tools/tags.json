@@ -690,5 +690,47 @@
   "keluarga": [
    "Rock"
   ]
+ },
+ "dd-wakeupkids-cycle": {
+  "genre": [
+   "Pop punk"
+  ],
+  "kota": [
+   "Gunungkidul"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-pesta-mewah": {
+  "genre": [
+   "Dance punk"
+  ],
+  "kota": [],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-ladhomess-providence": {
+  "genre": [
+   "Blackgaze",
+   "Post-metal",
+   "Shoegaze"
+  ],
+  "kota": [
+   "Surakarta"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-deminggu-giliranmu": {
+  "genre": [
+   "Alternative pop"
+  ],
+  "kota": [],
+  "keluarga": [
+   "Pop"
+  ]
  }
 }
