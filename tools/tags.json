@@ -754,5 +754,24 @@
   "keluarga": [
    "Rock"
   ]
+ },
+ "dd-starzgrey-unlovable": {
+  "genre": [
+   "Elektronik",
+   "Pop"
+  ],
+  "kota": [
+   "Bandung"
+  ],
+  "keluarga": [
+   "Pop"
+  ]
+ },
+ "dd-hitam-arwah": {
+  "genre": [],
+  "kota": [
+   "Malang"
+  ],
+  "keluarga": []
  }
 }
