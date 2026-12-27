@@ -773,5 +773,35 @@
    "Malang"
   ],
   "keluarga": []
+ },
+ "dd-biofana-love-work-party": {
+  "genre": [
+   "Punk"
+  ],
+  "kota": [
+   "Majalengka"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-radio-story-swallowed": {
+  "genre": [
+   "Rock alternatif",
+   "Pop punk"
+  ],
+  "kota": [
+   "Sidoarjo"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-majelis-lidah-berduri-mama": {
+  "genre": [],
+  "kota": [
+   "Yogyakarta"
+  ],
+  "keluarga": []
  }
 }
