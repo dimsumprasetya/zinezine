@@ -821,5 +821,10 @@
   "keluarga": [
    "Rock"
   ]
- }
+ },
+  "dd-the-raws-rezim-tak-lazim": {"genre": ["Punk"], "kota": ["Jakarta"], "keluarga": ["Rock"]},
+  "dd-paranoid-noise-self-titled": {"genre": ["Punk"], "kota": ["Jakarta"], "keluarga": ["Rock"]},
+  "dd-billkiss-bisa-bisanya": {"genre": [], "kota": ["Jakarta"], "keluarga": []},
+  "dd-barania-terjebak-di-kamu": {"genre": ["Pop"], "kota": ["Makassar"], "keluarga": ["Pop"]},
+  "dd-lush-half-loved": {"genre": ["Alternative pop"], "kota": ["Bandung"], "keluarga": ["Pop"]}
 }
