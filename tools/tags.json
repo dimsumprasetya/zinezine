@@ -822,9 +822,89 @@
    "Rock"
   ]
  },
-  "dd-the-raws-rezim-tak-lazim": {"genre": ["Punk"], "kota": ["Jakarta"], "keluarga": ["Rock"]},
-  "dd-paranoid-noise-self-titled": {"genre": ["Punk"], "kota": ["Jakarta"], "keluarga": ["Rock"]},
-  "dd-billkiss-bisa-bisanya": {"genre": [], "kota": ["Jakarta"], "keluarga": []},
-  "dd-barania-terjebak-di-kamu": {"genre": ["Pop"], "kota": ["Makassar"], "keluarga": ["Pop"]},
-  "dd-lush-half-loved": {"genre": ["Alternative pop"], "kota": ["Bandung"], "keluarga": ["Pop"]}
+ "dd-the-raws-rezim-tak-lazim": {
+  "genre": [
+   "Punk"
+  ],
+  "kota": [
+   "Jakarta"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-paranoid-noise-self-titled": {
+  "genre": [
+   "Punk"
+  ],
+  "kota": [
+   "Jakarta"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-billkiss-bisa-bisanya": {
+  "genre": [],
+  "kota": [
+   "Jakarta"
+  ],
+  "keluarga": []
+ },
+ "dd-barania-terjebak-di-kamu": {
+  "genre": [
+   "Pop"
+  ],
+  "kota": [
+   "Makassar"
+  ],
+  "keluarga": [
+   "Pop"
+  ]
+ },
+ "dd-lush-half-loved": {
+  "genre": [
+   "Alternative pop"
+  ],
+  "kota": [
+   "Bandung"
+  ],
+  "keluarga": [
+   "Pop"
+  ]
+ },
+ "dd-antrabez-pulang": {
+  "genre": [],
+  "kota": [
+   "Bali"
+  ],
+  "keluarga": []
+ },
+ "dd-z-the-destroyer-coming-to-destroy": {
+  "genre": [
+   "Thrash metal"
+  ],
+  "kota": [
+   "Klaten"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-gretshia-hujan": {
+  "genre": [],
+  "kota": [
+   "Bali"
+  ],
+  "keluarga": []
+ },
+ "dd-yaning-anasthasia-aku-dan-dia": {
+  "genre": [
+   "Pop"
+  ],
+  "kota": [],
+  "keluarga": [
+   "Pop"
+  ]
+ }
 }
