@@ -906,5 +906,37 @@
   "keluarga": [
    "Pop"
   ]
+ },
+ "dd-komonarcy-exorxix": {
+  "genre": [
+   "Hardcore",
+   "Beatdown"
+  ],
+  "kota": [
+   "Kupang"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-wayang-lagi-dan-lagi": {
+  "genre": [
+   "Rock alternatif"
+  ],
+  "kota": [],
+  "keluarga": [
+   "Rock"
+  ]
+ },
+ "dd-nucto-nukto-prototype": {
+  "genre": [
+   "Post-punk"
+  ],
+  "kota": [
+   "Makassar"
+  ],
+  "keluarga": [
+   "Rock"
+  ]
  }
 }
